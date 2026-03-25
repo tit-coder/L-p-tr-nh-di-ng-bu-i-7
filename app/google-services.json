@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137117111905",
+    "project_id": "createrealtime-7b56f",
+    "storage_bucket": "createrealtime-7b56f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137117111905:android:c0b501a044e49931a5fc20",
+        "android_client_info": {
+          "package_name": "com.example.createrealtime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB97qFkJy9NgdgleYGT9qYvwcvFlqL-EHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
